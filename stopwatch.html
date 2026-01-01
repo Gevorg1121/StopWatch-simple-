@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stopwatch</title>
+  <style>
+    :root{
+      --orange: #ffa600;
+    }
+    body{
+      background-color: var(--orange);
+      font-family: sans-serif;
+      color: #ffff;
+      text-align: center;
+    }
+    h1{
+      font-weight: 100;
+      font-size: 2.6em;
+      text-transform: uppercase;
+    }
+    span{
+      font-size: 2em;
+    }
+    button {
+      border-radius: 7.5px;
+      background-color: var(--orange);
+      color: #ffff;
+      border: solid 1px #ffff;
+      cursor: pointer;
+      font-size: 1.2em;
+      padding: 1em 0;
+      width: 10em;
+      margin: .5em;
+      &:hover{
+        transition: all .5s ease-in-out;
+        background-color: #ffff;
+        color: var(--orange);
+      }
+    }
+
+  </style>
+</head>
+<body>
+  <h1>Stopwatch</h1>
+  <p><span id="seconds">00</span>:<span id="miliseconds">00</span></p>
+  <button id="button-start">Start</button>
+  <button id="button-stop">Stop</button>  
+  <button id="button-reset">Reset</button>
+  <script src="scripte.js"></script>
+</body>
+</html>
